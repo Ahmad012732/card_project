@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zarah Card</title>
+</head>
+<style>
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 0;
+        margin: 0;
+        height: 100vh;
+    }
+    .container{
+        background: linear-gradient(rgb(62, 62, 60), rgb(183, 197, 201), rgb(46, 44, 199));
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        text-align: center;
+    }
+    .img{
+      width: 300px;
+      padding: 15px;
+      object-fit: cover;
+    }
+    .card{
+        border-radius: 5px;
+        max-width: 400px;
+       background-color: rgba(235, 242, 243, 0.27);
+        margin: auto;
+        height: 700px;
+        box-shadow: rgb(62, 62, 60);
+    }
+    .card p{
+        font-style:normal;
+        color: rgb(11, 11, 11);
+    }
+    .btn{
+        width: 250px;
+        padding: 10px;
+        border-radius: 10px;
+        background-color: blue;
+        border: none;
+        cursor: pointer;
+        box-shadow: rgb(39, 3, 220);
+    }
+    .btn:hover{
+        background-color:rgba(235, 242, 243, 0.27);
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="card">
+            <img src="./image/profle.png" class="img" alt="">
+        <h1>I'm a Web Developer</h1>
+        <p class>Create beautiful and responsive websites using HTML, CSS,
+        and JavaScript. Build projects that work on all devices.
+</p>
+        <button class="btn">Hire Me</button>
+        </div>
+    </div>
+</body>
+</html>
